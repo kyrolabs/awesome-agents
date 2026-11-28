@@ -261,6 +261,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 
 ## Automation
 
+- [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next): Open-source Rust 2024 + Kotlin System-0 autonomous Android mobile agent focused on speed and minimal token cost (3.82s first run with -90.7% tokens, 0.145s & 0 cloud LLM tokens on crystallized replay, 1:1 background virtual display, BYOK/Ollama & stdio MCP server, Apache-2.0, Android 10–16 only). ![GitHub Repo stars](https://img.shields.io/github/stars/chongyangzhang92-hub/Sol-Next?style=social)
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT): DemoGPT enables you to create quick demos by just using prompt. It applies ToT approach on Langchain documentation tree. ![GitHub Repo stars](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=social)
 - [RestGPT](https://github.com/Yifan-Song793/RestGPT): An LLM-based autonomous agent controlling real-world applications via RESTful APIs ![GitHub Repo stars](https://img.shields.io/github/stars/Yifan-Song793/RestGPT?style=social)
 - [XAgent](https://github.com/OpenBMB/XAgent): An Autonomous LLM Agent for Complex Task Solving ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/XAgent?style=social)
