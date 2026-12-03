@@ -186,6 +186,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Friday](https://github.com/splashxmoon/friday-code): Open-source (MIT) desktop app that runs Claude Code, Codex, Cursor and 15 more coding agents as one team on your own computer: they message each other, split work on a shared task board, each work in its own git worktree, and review each other's code. ![GitHub Repo stars](https://img.shields.io/github/stars/splashxmoon/friday-code?style=social)
 
 - [Alook](https://github.com/alookai/alook): Open-source, local-first group chat where people and local coding agents collaborate in shared rooms. ![GitHub Repo stars](https://img.shields.io/github/stars/alookai/alook?style=social)
+- [Localix CLI](https://github.com/localixai/localix-cli): Coding agent and agent runtime for the terminal, CI and scripts, written in Rust, on any model: a ChatGPT sign-in, OpenRouter, your own key or a local model (Ollama, LM Studio, llama.cpp). One binary under 4 MB, command `llx`. ![GitHub Repo stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 
 ## Research
 
