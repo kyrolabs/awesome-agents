@@ -189,6 +189,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 
 - [Alook](https://github.com/alookai/alook): Open-source, local-first group chat where people and local coding agents collaborate in shared rooms. ![GitHub Repo stars](https://img.shields.io/github/stars/alookai/alook?style=social)
 - [Localix CLI](https://github.com/localixai/localix-cli): Coding agent and agent runtime for the terminal, CI and scripts, written in Rust, on any model: a ChatGPT sign-in, OpenRouter, your own key or a local model (Ollama, LM Studio, llama.cpp). One binary under 4 MB, command `llx`. ![GitHub Repo stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
+- [OpenAgentd](https://github.com/lthoangg/openagentd): Open-source (Apache-2.0) local coding agent as a desktop app and CLI on a native Rust backend. Shows every tool call, diff and session cost; subagents, a scheduler, MCP and skills; works with your own model keys or local models, and continues from phone apps over an end-to-end encrypted relay. ![GitHub Repo stars](https://img.shields.io/github/stars/lthoangg/openagentd?style=social)
 
 ## Research
 
