@@ -243,8 +243,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Trina AX](https://github.com/trina-app/trina-ax): Self-hosted team workspace that runs Claude Code and Codex on shared company files and team skills, with folder permissions checked per person. ![GitHub Repo stars](https://img.shields.io/github/stars/trina-app/trina-ax?style=social)
 - [Varin](https://github.com/Astrmira/Varin): Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models. ![GitHub Repo stars](https://img.shields.io/github/stars/Astrmira/Varin?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
-
-- [Rudder](https://github.com/Undertone0809/rudder): Open-source (Apache-2.0) local agent harness for self-improving agent teams. Coordinates coding and workflow runtimes (Codex, Claude, Cursor, Bash, OpenClaw) with durable goals, issues, scheduled heartbeats, human approval gates, execution traces, spend tracking, and reusable skills/memory. [Website](https://rudderhq.dev) ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
+- [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 
 ## Game / Simulation
 
