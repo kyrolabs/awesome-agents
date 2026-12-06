@@ -210,6 +210,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [hyperresearch](https://github.com/jordan-gibbs/hyperresearch): Open-source CLI (MIT) that turns Claude Code or Codex into a deep research harness: wide-then-deep source gathering, a persistent markdown vault, and a citation check of every cited claim before the report ships. ![GitHub Repo stars](https://img.shields.io/github/stars/jordan-gibbs/hyperresearch?style=social)
 - [Academic Commercialization Agent](https://github.com/shuxiachai/academic-commercialization-agent): Multi-agent CrewAI pipeline that turns a research paper or topic into a cited commercialization screening report (technology readiness, manufacturing, patents, market); code freezes a validated source registry, the agents cite only from it, and the score is computed in code. ![GitHub Repo stars](https://img.shields.io/github/stars/shuxiachai/academic-commercialization-agent?style=social)
 - [OpenDraft](https://github.com/federicodeponte/opendraft): Open-source agent system that researches and writes papers, literature reviews and thesis drafts, keeping only citations whose DOI is held by at least two of CrossRef, OpenAlex and Semantic Scholar. ![GitHub Repo stars](https://img.shields.io/github/stars/federicodeponte/opendraft?style=social)
+- [SpecStream](https://specstream.ai): Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ## Conversational / General Agents
 
