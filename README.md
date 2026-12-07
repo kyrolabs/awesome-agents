@@ -243,7 +243,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Trina AX](https://github.com/trina-app/trina-ax): Self-hosted team workspace that runs Claude Code and Codex on shared company files and team skills, with folder permissions checked per person. ![GitHub Repo stars](https://img.shields.io/github/stars/trina-app/trina-ax?style=social)
 - [Varin](https://github.com/Astrmira/Varin): Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models. ![GitHub Repo stars](https://img.shields.io/github/stars/Astrmira/Varin?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
-- [Pots (pi-durable-bot)](https://github.com/Crokily/pi-durable-bot): Open-source Grok Bot alternative without the app. The full personal agent, right inside the chat apps you already use (Slack, Discord, Telegram, Feishu/Lark, WeChat and more), on the AI subscription you already pay for. ![GitHub Repo stars](https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social)
+- [Pots](https://github.com/Crokily/pi-durable-bot): The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for. ![GitHub Repo stars](https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social)
 
 ## Game / Simulation
 
