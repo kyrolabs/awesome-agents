@@ -243,6 +243,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Trina AX](https://github.com/trina-app/trina-ax): Self-hosted team workspace that runs Claude Code and Codex on shared company files and team skills, with folder permissions checked per person. ![GitHub Repo stars](https://img.shields.io/github/stars/trina-app/trina-ax?style=social)
 - [Varin](https://github.com/Astrmira/Varin): Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models. ![GitHub Repo stars](https://img.shields.io/github/stars/Astrmira/Varin?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
+- [Guaardvark](https://github.com/guaardvark/guaardvark): Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU. ![GitHub Repo stars](https://img.shields.io/github/stars/guaardvark/guaardvark?style=social)
 
 ## Game / Simulation
 
