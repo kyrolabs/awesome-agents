@@ -191,6 +191,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Localix CLI](https://github.com/localixai/localix-cli): Coding agent and agent runtime for the terminal, CI and scripts, written in Rust, on any model: a ChatGPT sign-in, OpenRouter, your own key or a local model (Ollama, LM Studio, llama.cpp). One binary under 4 MB, command `llx`. ![GitHub Repo stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 - [OpenAgentd](https://github.com/lthoangg/openagentd): Open-source (Apache-2.0) local coding agent as a desktop app and CLI on a native Rust backend. Shows every tool call, diff and session cost; subagents, a scheduler, MCP and skills; works with your own model keys or local models, and continues from phone apps over an end-to-end encrypted relay. ![GitHub Repo stars](https://img.shields.io/github/stars/lthoangg/openagentd?style=social)
 - [Aurora](https://github.com/Arvo-AI/aurora): Open-source (Apache-2.0) AI SRE. LangGraph agents take an alert, investigate across Kubernetes, AWS, Azure and GCP with kubectl and cloud CLIs in sandboxed pods, and write the root cause analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/Arvo-AI/aurora?style=social)
+- [intentic](https://github.com/intentic/intentic): Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff. ![GitHub Repo stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 
 ## Research
 
