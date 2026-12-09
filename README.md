@@ -275,6 +275,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [GrayMatter](https://github.com/angelnicolasc/graymatter): Local persistent memory layer, Go library, and MCP server for AI agents. Single static binary with hybrid retrieval, deterministic decay, self-building knowledge graph, Claude Code hooks, and terminal TUI. ![GitHub Repo stars](https://img.shields.io/github/stars/angelnicolasc/graymatter?style=social)
 - [CROW: LLM Wiki](https://github.com/crow-hq/llm-wiki-v2): Long-term memory for AI agents as a Markdown wiki you can read. A small typed classifier, not the LLM, decides which folder and note each fact or document merges into, so filing takes about a third of the LLM tokens of LLM routing; recall answers with cited notes. MCP server for Claude Code, Codex and any MCP client, and a Python library; runs fully local with Ollama. ![GitHub Repo stars](https://img.shields.io/github/stars/crow-hq/llm-wiki-v2?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted shared memory, document search and a code index for agents, with namespaces and roles for sharing one server. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
+- [Markbase](https://github.com/Markbase-Team/Markbase): Shared markdown docs for a team and its agents. Agents read, search and edit them over MCP, with comments and version history, from Claude, Codex, Cursor or ChatGPT. ![GitHub Repo stars](https://img.shields.io/github/stars/Markbase-Team/Markbase?style=social)
 
 ## Automation
 
