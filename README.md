@@ -245,6 +245,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Varin](https://github.com/Astrmira/Varin): Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models. ![GitHub Repo stars](https://img.shields.io/github/stars/Astrmira/Varin?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
 - [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
+- [agy-hq](https://github.com/zjshen14/agy-hq): Lightweight Personal Agent OS in pure Go (Apache-2.0) for Google Antigravity on macOS and Linux — separates the engine from a git-ignored private vault, fans coding work out into isolated git worktrees, runs 0-token background checks, and gates outbound actions behind SHA-256 approvals. ![GitHub Repo stars](https://img.shields.io/github/stars/zjshen14/agy-hq?style=social)
 
 ## Game / Simulation
 
