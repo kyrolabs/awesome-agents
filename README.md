@@ -300,6 +300,9 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent): Open-source (MIT) MCP server and Python library that lets an AI agent drive a real Android phone over ADB, with 66 tools, a Skill Hub of 117 skills for 113 apps that replay routes with no LLM, and human-in-the-loop captcha solving. ![GitHub Repo stars](https://img.shields.io/github/stars/ghost-in-the-droid/android-agent?style=social)
 
 
+- [Holosol](https://github.com/staccDOTsol/holosol-iaas): Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway with dynamic break-even pay-per-call pricing over x402 v2, Streamable HTTP MCP (`xyz.holosol/superrpc`), and live A2A agent card (https://holosol.xyz). ![GitHub Repo stars](https://img.shields.io/github/stars/staccDOTsol/holosol-iaas?style=social)
+
+
 ### Browser
 
 - [Skyvern](https://github.com/Skyvern-AI/skyvern): Automates browser workflows with LLMs and computer vision; its agents log in to portals, fill out forms, download files, and extract structured data. ![GitHub Repo stars](https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social)
