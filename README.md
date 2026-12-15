@@ -192,7 +192,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [OpenAgentd](https://github.com/lthoangg/openagentd): Open-source (Apache-2.0) local coding agent as a desktop app and CLI on a native Rust backend. Shows every tool call, diff and session cost; subagents, a scheduler, MCP and skills; works with your own model keys or local models, and continues from phone apps over an end-to-end encrypted relay. ![GitHub Repo stars](https://img.shields.io/github/stars/lthoangg/openagentd?style=social)
 - [Aurora](https://github.com/Arvo-AI/aurora): Open-source (Apache-2.0) AI SRE. LangGraph agents take an alert, investigate across Kubernetes, AWS, Azure and GCP with kubectl and cloud CLIs in sandboxed pods, and write the root cause analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/Arvo-AI/aurora?style=social)
 - [Bello](https://github.com/Makson179/Bello): CLI coding harness that pairs a coding agent with optional runtime supervisor, completion reviewer and adversary roles, each configured separately, plus an optional local model that shortens tool output before the agent reads it. ![GitHub Repo stars](https://img.shields.io/github/stars/Makson179/Bello?style=social)
-- [VibeDoc](https://github.com/calderbuild/VibeDoc): Open-source AI product manager and architect agent that turns a product idea into PRDs, architecture diagrams, and coding prompts ![GitHub Repo stars](https://img.shields.io/github/stars/calderbuild/VibeDoc?style=social)
+- [VibeDoc](https://github.com/calderbuild/VibeDoc): Open-source AI product manager and architect agent that turns a product idea into PRDs, architecture diagrams, and coding prompts. ![GitHub Repo stars](https://img.shields.io/github/stars/calderbuild/VibeDoc?style=social)
 
 ## Research
 
@@ -246,7 +246,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Varin](https://github.com/Astrmira/Varin): Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models. ![GitHub Repo stars](https://img.shields.io/github/stars/Astrmira/Varin?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
 - [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
-- [MeetSpot](https://github.com/calderbuild/MeetSpot): Multi-person fair meeting point AI agent combining geometric center optimization with LLM constraint parsing ![GitHub Repo stars](https://img.shields.io/github/stars/calderbuild/MeetSpot?style=social)
+- [MeetSpot](https://github.com/calderbuild/MeetSpot): Multi-person fair meeting point AI agent combining geometric center optimization with LLM constraint parsing. ![GitHub Repo stars](https://img.shields.io/github/stars/calderbuild/MeetSpot?style=social)
 
 ## Game / Simulation
 
