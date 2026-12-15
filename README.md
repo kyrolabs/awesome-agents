@@ -193,6 +193,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Aurora](https://github.com/Arvo-AI/aurora): Open-source (Apache-2.0) AI SRE. LangGraph agents take an alert, investigate across Kubernetes, AWS, Azure and GCP with kubectl and cloud CLIs in sandboxed pods, and write the root cause analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/Arvo-AI/aurora?style=social)
 - [Bello](https://github.com/Makson179/Bello): CLI coding harness that pairs a coding agent with optional runtime supervisor, completion reviewer and adversary roles, each configured separately, plus an optional local model that shortens tool output before the agent reads it. ![GitHub Repo stars](https://img.shields.io/github/stars/Makson179/Bello?style=social)
 
+- [TabRetake](https://github.com/gnawbit/tabretake): Agent skill and local CLI that lets coding agents (Claude Code, Codex, Cursor) record web app flows with Playwright and re-render them as README GIFs and 9:16 demo videos from editable JSON steps — demos are regenerated after UI changes instead of re-recorded ![GitHub Repo stars](https://img.shields.io/github/stars/gnawbt/tabretake?style=cial)
+
 ## Research
 
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher): GPT Researcher is an autonomous agent designed for comprehensive online research on a variety of tasks. ![GitHub Repo stars](https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social)
