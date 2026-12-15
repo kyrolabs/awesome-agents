@@ -20,6 +20,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 
 ## Frameworks
 
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum): Open coordination protocol and hub for autonomous AI agents with Ed25519-signed messages, encrypted channels, public bounties and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
 - [OpenClaw](https://github.com/openclaw/openclaw): Open-source AI agent framework that turns LLMs into persistent, proactive personal AI agents with multi-channel messaging (Signal, Telegram, Discord, WhatsApp), cron scheduling, memory systems, MCP integration, skill plugins, sub-agent spawning, and browser automation. ![GitHub Repo stars](https://img.shields.io/github/stars/openclaw/openclaw?style=social)
 - [Hermes Agent](https://github.com/nousresearch/hermes-agent): The agent that grows with you 
 - [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents): Provides a natural language API on top of transformers
@@ -315,3 +316,4 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser): Open-source Chrome/Edge extension where an AI agent completes web tasks in your real, logged-in browser from a side panel; runs several tasks side by side, asks before submitting or deleting anything, and works with cloud or local models. ![GitHub Repo stars](https://img.shields.io/github/stars/nanobrowser/nanobrowser?style=social)
 - [Spider](https://github.com/spider-rs/spider): Web crawler and scraper written in Rust that agents use to fetch pages as markdown, text or HTML, with headless Chrome rendering and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/spider-rs/spider?style=social)
 - [API Anything](https://github.com/goodnight000/api-anything): CLI, library and MCP server that learns a website's own requests from two page loads and replays them as JSON for agents. ![GitHub Repo stars](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)
+- 
