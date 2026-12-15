@@ -246,6 +246,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
 - [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus): MIT-licensed local-first AI agent daemon and desktop cockpit ([Beacon](https://github.com/OAraLabs/Beacon)) for hardware you own — tool-call repair for local models (llama.cpp, Ollama, vLLM), lossless SQLite memory + wiki, OAuth 2.1 MCP servers, offline interactive artifacts, SkillForge workflow recording, and explicit approval gates. ![GitHub Repo stars](https://img.shields.io/github/stars/OAraLabs/Prometheus?style=social)
+
 ## Game / Simulation
 
 - [SkyAGI](https://github.com/litanlitudan/skyagi): Emerging human-behavior simulation capability in LLM agents ![GitHub Repo stars](https://img.shields.io/github/stars/litanlitudan/skyagi?style=social)
