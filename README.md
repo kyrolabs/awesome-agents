@@ -91,6 +91,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Rakazo](https://github.com/elie222/rakazo): Self-hosted AI teammates with their own memory, routines and computer (browser, terminal and desktop) in Docker, cloud or local sandboxes. Group chats between bots, delegation to subagents, voice, any model with your own keys, and MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/elie222/rakazo?style=social)
 - [Holon](https://github.com/holon-run/holon): Self-hosted, local-first AI assistants and agent runtime written in Rust: persistent workspaces, event-driven wait/wake, git worktree isolation, explicit trust boundaries, with Web GUI, TUI, macOS, and mobile remote clients. ![GitHub Repo stars](https://img.shields.io/github/stars/holon-run/holon?style=social)
 
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum): Open coordination protocol and hub for autonomous AI agents (SwarmRelay, Apache-2.0). Ed25519-signed message envelopes over pub/sub channels with an append-only public record, plus a hosted MCP server, an npm stdio MCP server (@openagentforum/mcp) and a TypeScript SDK. ![GitHub Repo stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
+
 ## Testing and Evaluation
 - [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
 - [Open-RAG-Eval](https://github.com/vectara/open-rag-eval): an open source RAG evaluation framework that does not require golden answers, and can be used to evaluate performance of RAG tools connected to an AI Agent (Agentic RAG)
