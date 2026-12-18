@@ -278,6 +278,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [CROW: LLM Wiki](https://github.com/crow-hq/llm-wiki-v2): Long-term memory for AI agents as a Markdown wiki you can read. A small typed classifier, not the LLM, decides which folder and note each fact or document merges into, so filing takes about a third of the LLM tokens of LLM routing; recall answers with cited notes. MCP server for Claude Code, Codex and any MCP client, and a Python library; runs fully local with Ollama. ![GitHub Repo stars](https://img.shields.io/github/stars/crow-hq/llm-wiki-v2?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted shared memory, document search and a code index for agents, with namespaces and roles for sharing one server. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
 
+- [PodLocal](https://github.com/JinghaoZhao/podlocal): Local-first AI podcast knowledge base and coding-agent skill (Claude Code, Codex, Cursor, Ollama) with zero-HF_TOKEN speaker-diarized transcription (~75x RT on Apple Silicon MLX, faster-whisper + sherpa-onnx on Linux/Docker), bilingual notes, cross-episode BM25 RAG with clickable `[MM:SS]` audio citations, and 11 PKM exports (Obsidian, Notion, Readwise, Logseq, Anki). ![GitHub Repo stars](https://img.shields.io/github/stars/JinghaoZhao/podlocal?style=social)
+
 ## Automation
 
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT): DemoGPT enables you to create quick demos by just using prompt. It applies ToT approach on Langchain documentation tree. ![GitHub Repo stars](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=social)
