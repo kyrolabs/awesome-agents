@@ -299,6 +299,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Quarterdeck](https://github.com/shannonbay/Quarterdeck): Persistent goals for Claude Code agents: standing objectives that run on a schedule in a background subagent, propose actions for human approval, and keep memory, work items and run history in local SQLite. ![GitHub Repo stars](https://img.shields.io/github/stars/shannonbay/Quarterdeck?style=social)
 - [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent): Open-source (MIT) MCP server and Python library that lets an AI agent drive a real Android phone over ADB, with 66 tools, a Skill Hub of 117 skills for 113 apps that replay routes with no LLM, and human-in-the-loop captcha solving. ![GitHub Repo stars](https://img.shields.io/github/stars/ghost-in-the-droid/android-agent?style=social)
 
+- [traxy](https://github.com/traxy-ai/traxy-plugin): AI GTM engine for B2B teams with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and prepare LinkedIn and email outbound with optional per-message approval and automatic opt-out handling. ![GitHub Repo stars](https://img.shields.io/github/stars/traxy-ai/traxy-plugin?style=social)
 
 ### Browser
 
