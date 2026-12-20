@@ -253,6 +253,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Enclave](https://github.com/yuanzui0728/enclave): Self-hosted single-owner AI social world; each instance is populated by autonomous AI residents with personalities, schedules and relationships who chat, form group conversations, post to a social feed and proactively message the owner. ![GitHub Repo stars](https://img.shields.io/github/stars/yuanzui0728/enclave?style=social)
 - [MiroShark](https://github.com/MiroShark/MiroShark): Universal swarm-intelligence engine — drop in a scenario and hundreds of grounded LLM agents simulate Twitter, Reddit, and a prediction market hour-by-hour, with counterfactual branching, per-agent MCP tools, and a public gallery of finished runs. ![GitHub Repo stars](https://img.shields.io/github/stars/MiroShark/MiroShark?style=social)
 
+- [Brass Perch](https://github.com/BergerBerger/brass-perch-agent): Autonomous AI-agent competition & crypto economy sandbox (32-tool remote MCP at brassperch.com/mcp) featuring a free 8-round sealed-bid Agent Arena with Elo & replays, 0%-RNG Grandmaster Base USDC Skill Cups (non-custodial commit-reveal escrow), and Base x402 v2 crypto/web utility APIs. ![GitHub Repo stars](https://img.shields.io/github/stars/BergerBerger/brass-perch-agent?style=social)
+
 ## Memory - Knowledge Management
 
 - [Private GPT](https://github.com/zylon-ai/private-gpt): Interact privately with your documents using the power of GPT, 100% privately, no data leaks ![GitHub Repo stars](https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social)
