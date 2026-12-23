@@ -196,6 +196,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Bello](https://github.com/Makson179/Bello): CLI coding harness that pairs a coding agent with optional runtime supervisor, completion reviewer and adversary roles, each configured separately, plus an optional local model that shortens tool output before the agent reads it. ![GitHub Repo stars](https://img.shields.io/github/stars/Makson179/Bello?style=social)
 - [Reformed Agent](https://github.com/yungSNAT/reformed-agent): Rust agent runtime for the command line, a terminal UI or chat platforms, with resumable sessions and subagents. ![GitHub Repo stars](https://img.shields.io/github/stars/yungSNAT/reformed-agent?style=social)
 - [OpenQodex](https://github.com/openqodex/openqodex): AI code review that checks a change before you push and reviews pull requests in your own CI, with a code graph of your repository. ![GitHub Repo stars](https://img.shields.io/github/stars/openqodex/openqodex?style=social)
+- [intentic](https://github.com/intentic/intentic): Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff. ![GitHub Repo stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 
 ## Research
 
