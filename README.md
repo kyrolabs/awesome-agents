@@ -253,6 +253,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 - [Pots](https://github.com/Crokily/pi-durable-bot): Self-hosted personal agent that runs as a bot in your team chat apps, carries out tasks on your own machine, and hands the screen back to you when a step needs a person. ![GitHub Repo stars](https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social)
 - [Guaardvark](https://github.com/guaardvark/guaardvark): Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU. ![GitHub Repo stars](https://img.shields.io/github/stars/guaardvark/guaardvark?style=social)
+- [Agent Barn](https://github.com/aai-labs/agent-barn): Self-hosted control plane that runs AI agents on your own Kubernetes cluster and records every conversation, tool call and cost. ![GitHub Repo stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 
 ## Game / Simulation
 
