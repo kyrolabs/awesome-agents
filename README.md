@@ -313,6 +313,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Quarterdeck](https://github.com/shannonbay/Quarterdeck): Persistent goals for Claude Code agents: standing objectives that run on a schedule in a background subagent, propose actions for human approval, and keep memory, work items and run history in local SQLite. ![GitHub Repo stars](https://img.shields.io/github/stars/shannonbay/Quarterdeck?style=social)
 - [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent): Open-source (MIT) MCP server and Python library that lets an AI agent drive a real Android phone over ADB, with 66 tools, a Skill Hub of 117 skills for 113 apps that replay routes with no LLM, and human-in-the-loop captcha solving. ![GitHub Repo stars](https://img.shields.io/github/stars/ghost-in-the-droid/android-agent?style=social)
 - [Lusor](https://github.com/lusor-ai/lusor): Mobile automation harness for running AI agents on real iPhone and Android devices. ![GitHub Repo stars](https://img.shields.io/github/stars/lusor-ai/lusor?style=social)
+- [Computer Use Linux](https://github.com/omerdeb/computer-use-linux): Open-source (MIT) MCP server, CLI, HTTP, and Python interface for driving real desktops (Linux first with Wayland/X11, plus Windows and macOS) using AT-SPI/UIA/AX accessibility trees, 0.1 s screenshots, live terminal control, and parallel agent cursors. ![GitHub Repo stars](https://img.shields.io/github/stars/omerdeb/computer-use-linux?style=social)
 
 
 ### Browser
