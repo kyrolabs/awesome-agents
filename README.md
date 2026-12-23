@@ -251,6 +251,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
 - [Rudder](https://github.com/Undertone0809/rudder): Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 - [Pots](https://github.com/Crokily/pi-durable-bot): Self-hosted personal agent that runs as a bot in your team chat apps, carries out tasks on your own machine, and hands the screen back to you when a step needs a person. ![GitHub Repo stars](https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social)
+- [Guaardvark](https://github.com/guaardvark/guaardvark): Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU. ![GitHub Repo stars](https://img.shields.io/github/stars/guaardvark/guaardvark?style=social)
 
 ## Game / Simulation
 
