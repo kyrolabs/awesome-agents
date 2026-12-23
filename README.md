@@ -107,6 +107,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit): Open-source signed record of what AI agents do. Each tool call is decided before it runs (allow, deny or hold for a person) and written into an Ed25519-signed hash chain; a run exports as a bundle anyone can verify offline. Works with Claude Code, Codex, Cursor and other coding agents, and with the OpenAI Agents SDK, LangGraph and MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect): Records TypeScript agent runs locally, compares tool calls and checks for missing steps in CI. ![GitHub Repo stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
 - [AgentLeak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets. ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social)
+- [traceroot](https://github.com/traceroot-ai/traceroot): Agent observability platform that traces model and tool calls, flags failing production runs and verifies fixes with evals. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
 
 ## Software Development
 
