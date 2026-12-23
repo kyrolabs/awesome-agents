@@ -201,6 +201,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [OpenQodex](https://github.com/openqodex/openqodex): AI code review that checks a change before you push and reviews pull requests in your own CI, with a code graph of your repository. ![GitHub Repo stars](https://img.shields.io/github/stars/openqodex/openqodex?style=social)
 - [intentic](https://github.com/intentic/intentic): Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff. ![GitHub Repo stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 - [Hub](https://github.com/icons8/hub): Self-hosted hub that runs many AI coding agent sessions at once, hands out the work and brings you only the decisions in the browser or Telegram. ![GitHub Repo stars](https://img.shields.io/github/stars/icons8/hub?style=social)
+- [Archify](https://github.com/tt-a1i/archify): Open-source (Apache-2.0) interactive & editable architecture diagram skill for Claude Code, Codex, Cursor, and other coding agents — deterministic SVG/HTML across 10 diagram types, offline Shift+E Direct Edit, `.excalidraw` export, local zero-upload codebase analysis, and CI drift checks. ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social)
 
 ## Research
 
