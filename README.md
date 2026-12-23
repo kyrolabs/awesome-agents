@@ -110,6 +110,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [AgentLeak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets. ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social)
 - [traceroot](https://github.com/traceroot-ai/traceroot): Agent observability platform that traces model and tool calls, flags failing production runs and verifies fixes with evals. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
 
+- [Voice-Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape): Open-source, source-audited catalog and Node CLI validator for 16 public speech, meeting-diarization, and voice-agent evaluation benchmarks (MIT/CC0, archived with Zenodo DOI). ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/voice-agent-benchmark-landscape?style=social)
+
 ## Software Development
 
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT): The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming ![GitHub Repo stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=social)
