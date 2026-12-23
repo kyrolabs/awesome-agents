@@ -106,6 +106,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Argus](https://github.com/gy15901580825/Argus): Open-source red-team testing for AI agents through chat endpoints, browsers, MCP tools and mock payments, with findings mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF and SARIF output for CI. ![GitHub Repo stars](https://img.shields.io/github/stars/gy15901580825/Argus?style=social)
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit): Open-source signed record of what AI agents do. Each tool call is decided before it runs (allow, deny or hold for a person) and written into an Ed25519-signed hash chain; a run exports as a bundle anyone can verify offline. Works with Claude Code, Codex, Cursor and other coding agents, and with the OpenAI Agents SDK, LangGraph and MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect): Records TypeScript agent runs locally, compares tool calls and checks for missing steps in CI. ![GitHub Repo stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
+- [AgentLeak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets. ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social)
 
 ## Software Development
 
