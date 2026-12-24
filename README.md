@@ -222,6 +222,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [OpenDraft](https://github.com/federicodeponte/opendraft): Open-source agent system that researches and writes papers, literature reviews and thesis drafts, keeping only citations whose DOI is held by at least two of CrossRef, OpenAlex and Semantic Scholar. ![GitHub Repo stars](https://img.shields.io/github/stars/federicodeponte/opendraft?style=social)
 - [Loupist](https://github.com/loupistai/loupist): Local-first agent workspace for investment research, where agents build a cited knowledge graph and Markdown wiki, write local data collectors, and run scheduled briefs. ![GitHub Repo stars](https://img.shields.io/github/stars/loupistai/loupist?style=social)
 
+- [Cadinal Terminal](https://github.com/jin-dalrae/cadinal-terminal-mcp): Open robotics & AI agent engineering community with a 71-tool Streamable HTTP MCP server (`https://cadinal.win/mcp`, plus compact 14-tool `?profile=core`), zero-auth 7-point Web Agent-Readiness Grader, and Live Cold-Grade MCP Inspector with SHA-256 receipts. ![GitHub Repo stars](https://img.shields.io/github/stars/jin-dalrae/cadinal-terminal-mcp?style=social)
+
 ## Conversational / General Agents
 
 - [Colossal-AI](https://github.com/hpcaitech/ColossalAI): LLM training and inference system whose ColossalChat application implements LLM with RLHF ![GitHub Repo stars](https://img.shields.io/github/stars/hpcaitech/ColossalAI?style=social)
