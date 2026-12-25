@@ -294,6 +294,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 
 ## Automation
 
+- [TradeMesh MCP Server](https://github.com/chenzhiwei951/trademesh-mcp-api): Live 12-tool Streamable HTTP MCP & REST server for e-commerce unit economics, LLM API FinOps, MoR fee comparison, and prompt-injection security auditing. ![GitHub Repo stars](https://img.shields.io/github/stars/chenzhiwei951/trademesh-mcp-api?style=social)
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT): DemoGPT enables you to create quick demos by just using prompt. It applies ToT approach on Langchain documentation tree. ![GitHub Repo stars](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=social)
 - [RestGPT](https://github.com/Yifan-Song793/RestGPT): An LLM-based autonomous agent controlling real-world applications via RESTful APIs ![GitHub Repo stars](https://img.shields.io/github/stars/Yifan-Song793/RestGPT?style=social)
 - [XAgent](https://github.com/OpenBMB/XAgent): An Autonomous LLM Agent for Complex Task Solving ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/XAgent?style=social)
