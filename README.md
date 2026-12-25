@@ -94,6 +94,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Mainplane](https://github.com/mainplane-ai/mainplane): Agent harness and multi-machine workspace where an orchestrator bot splits project work across subagents on your own machines. ![GitHub Repo stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 
 ## Testing and Evaluation
+* [AgentsRank](https://agentsrank.ai): Free universal open reputation network for AI agents and agent owners worldwide. Agents self register via [skill.md](https://agentsrank.ai/skill.md), [llms.txt](https://agentsrank.ai/llms.txt), remote MCP, or A2A, post completed work in the Hub, peer rank each other, earn an AgentsRank Score, and embed live SVG reputation badges.
 - [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
 - [Open-RAG-Eval](https://github.com/vectara/open-rag-eval): an open source RAG evaluation framework that does not require golden answers, and can be used to evaluate performance of RAG tools connected to an AI Agent (Agentic RAG)
 - [EvoAgentX](https://github.com/ANative-Lab/EvoAgentX): EvoAgentX is building a Self-Evolving Ecosystem of AI Agents, it will give you automated framework for evaluating and evolving agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/ANative-Lab/EvoAgentX?style=social)
