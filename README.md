@@ -259,6 +259,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Guaardvark](https://github.com/guaardvark/guaardvark): Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU. ![GitHub Repo stars](https://img.shields.io/github/stars/guaardvark/guaardvark?style=social)
 - [Agent Barn](https://github.com/aai-labs/agent-barn): Self-hosted control plane that runs AI agents on your own Kubernetes cluster and records every conversation, tool call and cost. ![GitHub Repo stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 - [CraftBot](https://github.com/CraftOS-dev/CraftBot): Self-hosted general agent that plans and carries out tasks, keeps memory, and builds and operates small apps of its own to work with you. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftOS-dev/CraftBot?style=social)
+- [Tianji Ziwei](https://github.com/xuejinwei97/tianji-ziwei-skill): Deterministic, zero-hallucination lunisolar astrology (Zi Wei Dou Shu) and Yangzhai 64-hexagram agent skill, STDIO/HTTP MCP server, and A2A agent with fail-closed validation and structured JSON outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/xuejinwei97/tianji-ziwei-skill?style=social)
 
 ## Game / Simulation
 
