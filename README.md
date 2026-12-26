@@ -92,6 +92,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Holon](https://github.com/holon-run/holon): Self-hosted, local-first AI assistants and agent runtime written in Rust: persistent workspaces, event-driven wait/wake, git worktree isolation, explicit trust boundaries, with Web GUI, TUI, macOS, and mobile remote clients. ![GitHub Repo stars](https://img.shields.io/github/stars/holon-run/holon?style=social)
 - [Stigmer](https://github.com/stigmer/stigmer): Backend for in-product agents that gives each of your customers an agent with its own computer and isolated data. ![GitHub Repo stars](https://img.shields.io/github/stars/stigmer/stigmer?style=social)
 - [Mainplane](https://github.com/mainplane-ai/mainplane): Agent harness and multi-machine workspace where an orchestrator bot splits project work across subagents on your own machines. ![GitHub Repo stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
+- [BoxLite](https://github.com/boxlite-ai/boxlite): Embeddable runtime that runs agent code in local Linux microVMs on Apple Silicon or Linux with KVM. ![GitHub Repo stars](https://img.shields.io/github/stars/boxlite-ai/boxlite?style=social)
 
 ## Testing and Evaluation
 - [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
