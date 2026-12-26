@@ -291,6 +291,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [GrayMatter](https://github.com/angelnicolasc/graymatter): Local persistent memory layer, Go library, and MCP server for AI agents. Single static binary with hybrid retrieval, deterministic decay, self-building knowledge graph, Claude Code hooks, and terminal TUI. ![GitHub Repo stars](https://img.shields.io/github/stars/angelnicolasc/graymatter?style=social)
 - [CROW: LLM Wiki](https://github.com/crow-hq/llm-wiki-v2): Long-term memory for AI agents and documents, stored as a Markdown wiki you can read, where a typed classifier files each fact and recall answers with cited notes. ![GitHub Repo stars](https://img.shields.io/github/stars/crow-hq/llm-wiki-v2?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted shared memory, document search and a code index for agents, with namespaces and roles for sharing one server. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
+- [KRouter](https://github.com/398894496-arch/KRouter): Local-first, zero-LLM-ingest plain-Markdown memory & MCP server for coding agents; cites source pages, supersedes outdated rules in Git, and refuses when memory has nothing. ![GitHub Repo stars](https://img.shields.io/github/stars/398894496-arch/KRouter?style=social)
+
 
 ## Automation
 
