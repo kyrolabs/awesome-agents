@@ -269,6 +269,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 
 ## Memory - Knowledge Management
 
+- [Psionic](https://github.com/austininseoul/psionic-oss): MIT open-source single-file SQLite WAL long-term memory engine and 9-tool MCP server in Rust for Claude Code, Cursor, and Codex. Fuses 5 retrieval lanes (FTS5 BM25, rare-term IDF, trigram, entity graph, int8 vectors) in ~1.6 ms locally or via free hosted Streamable HTTP MCP (`https://cloud.psionic.sh/mcp`) with SHA-256 sealed benchmarks (`99.20%` LongMemEval-S). ![GitHub Repo stars](https://img.shields.io/github/stars/austininseoul/psionic-oss?style=social)
 - [Private GPT](https://github.com/zylon-ai/private-gpt): Interact privately with your documents using the power of GPT, 100% privately, no data leaks ![GitHub Repo stars](https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social)
 - [Local GPT](https://github.com/PromtEngineer/localGPT): Inspired on Private GPT with the GPT4ALL model replaced with the Vicuna-7B model and using the InstructorEmbeddings instead of LlamaEmbeddings ![GitHub Repo stars](https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social)
 - [Second Brain AI Agent](https://github.com/flepied/second-brain-agent): A streamlit app to dialog with your second brain notes using OpenAI and ChromaDB locally. ![GitHub Repo stars](https://img.shields.io/github/stars/flepied/second-brain-agent?style=social)
