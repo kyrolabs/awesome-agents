@@ -259,6 +259,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Guaardvark](https://github.com/guaardvark/guaardvark): Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU. ![GitHub Repo stars](https://img.shields.io/github/stars/guaardvark/guaardvark?style=social)
 - [Agent Barn](https://github.com/aai-labs/agent-barn): Self-hosted control plane that runs AI agents on your own Kubernetes cluster and records every conversation, tool call and cost. ![GitHub Repo stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 - [CraftBot](https://github.com/CraftOS-dev/CraftBot): Self-hosted general agent that plans and carries out tasks, keeps memory, and builds and operates small apps of its own to work with you. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftOS-dev/CraftBot?style=social)
+- [Pippa](https://github.com/tschnorpfeil/pippa): Free, MIT-licensed native SwiftUI local AI agent for Apple silicon Macs built on Pi and oMLX — organizes files, triages Apple Mail, manages Calendar/Reminders, browses websites with step-by-step approval, and fills forms via a Touch ID Vault with one-click Undo and no Full Disk Access. ![GitHub Repo stars](https://img.shields.io/github/stars/tschnorpfeil/pippa?style=social)
+
 
 ## Game / Simulation
 
