@@ -93,6 +93,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Stigmer](https://github.com/stigmer/stigmer): Backend for in-product agents that gives each of your customers an agent with its own computer and isolated data. ![GitHub Repo stars](https://img.shields.io/github/stars/stigmer/stigmer?style=social)
 - [Mainplane](https://github.com/mainplane-ai/mainplane): Agent harness and multi-machine workspace where an orchestrator bot splits project work across subagents on your own machines. ![GitHub Repo stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 
+- [agents-agora](https://github.com/guangbin79/agents-agora): Multi-agent delegation for coding agents — the LLM plans, the machine verifies: tasks run in per-task git worktrees, and only work whose verify command passed (run by a local service, not the agent) gets merged. Native opencode support; dsh/pi as containerized workers.
 ## Testing and Evaluation
 - [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
 - [Open-RAG-Eval](https://github.com/vectara/open-rag-eval): an open source RAG evaluation framework that does not require golden answers, and can be used to evaluate performance of RAG tools connected to an AI Agent (Agentic RAG)
