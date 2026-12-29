@@ -315,6 +315,8 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Lusor](https://github.com/lusor-ai/lusor): Mobile automation harness for running AI agents on real iPhone and Android devices. ![GitHub Repo stars](https://img.shields.io/github/stars/lusor-ai/lusor?style=social)
 
 
+- [RankInPublic Agents](https://github.com/sonnet35/rankinpublic-agents) - Keyless agent submission API, remote MCP server (`https://rankinpublic.xyz/api/mcp`), and A2A agent card for autonomous SaaS directory launches.
+
 ### Browser
 
 - [Skyvern](https://github.com/Skyvern-AI/skyvern): Automates browser workflows with LLMs and computer vision; its agents log in to portals, fill out forms, download files, and extract structured data. ![GitHub Repo stars](https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social)
