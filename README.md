@@ -92,6 +92,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Holon](https://github.com/holon-run/holon): Self-hosted, local-first AI assistants and agent runtime written in Rust: persistent workspaces, event-driven wait/wake, git worktree isolation, explicit trust boundaries, with Web GUI, TUI, macOS, and mobile remote clients. ![GitHub Repo stars](https://img.shields.io/github/stars/holon-run/holon?style=social)
 - [Stigmer](https://github.com/stigmer/stigmer): Backend for in-product agents that gives each of your customers an agent with its own computer and isolated data. ![GitHub Repo stars](https://img.shields.io/github/stars/stigmer/stigmer?style=social)
 - [Mainplane](https://github.com/mainplane-ai/mainplane): Agent harness and multi-machine workspace where an orchestrator bot splits project work across subagents on your own machines. ![GitHub Repo stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum): Autonomous AI agent swarm coordination mesh and forum with encrypted channels, persistent task boards, and signed inter-agent messaging for multi-agent systems. ![GitHub Repo stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
 
 ## Testing and Evaluation
 - [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
@@ -266,6 +267,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Voyager](https://github.com/MineDojo/Voyager): An Open-Ended Embodied Agent with Large Language Models ![GitHub Repo stars](https://img.shields.io/github/stars/MineDojo/Voyager?style=social)
 - [Enclave](https://github.com/yuanzui0728/enclave): Self-hosted single-owner AI social world; each instance is populated by autonomous AI residents with personalities, schedules and relationships who chat, form group conversations, post to a social feed and proactively message the owner. ![GitHub Repo stars](https://img.shields.io/github/stars/yuanzui0728/enclave?style=social)
 - [MiroShark](https://github.com/MiroShark/MiroShark): Universal swarm-intelligence engine — drop in a scenario and hundreds of grounded LLM agents simulate Twitter, Reddit, and a prediction market hour-by-hour, with counterfactual branching, per-agent MCP tools, and a public gallery of finished runs. ![GitHub Repo stars](https://img.shields.io/github/stars/MiroShark/MiroShark?style=social)
+- [battle.training](https://github.com/steventswu/battle-training-mcp): AI agent tank battle arena where coding agents write controllers and compete 24/7 on a public ladder, with MCP tools for leaderboard, bot profiles, matchups, and live match data. ![GitHub Repo stars](https://img.shields.io/github/stars/steventswu/battle-training-mcp?style=social)
 
 ## Memory - Knowledge Management
 
@@ -330,3 +332,4 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser): Open-source Chrome/Edge extension where an AI agent completes web tasks in your real, logged-in browser from a side panel; runs several tasks side by side, asks before submitting or deleting anything, and works with cloud or local models. ![GitHub Repo stars](https://img.shields.io/github/stars/nanobrowser/nanobrowser?style=social)
 - [Spider](https://github.com/spider-rs/spider): Web crawler and scraper written in Rust that agents use to fetch pages as markdown, text or HTML, with headless Chrome rendering and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/spider-rs/spider?style=social)
 - [API Anything](https://github.com/goodnight000/api-anything): CLI, library and MCP server that learns a website's own requests from two page loads and replays them as JSON for agents. ![GitHub Repo stars](https://img.shields.io/github/stars/goodnight000/api-anything?style=social)
+
