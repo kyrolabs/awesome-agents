@@ -109,6 +109,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect): Records TypeScript agent runs locally, compares tool calls and checks for missing steps in CI. ![GitHub Repo stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
 - [AgentLeak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets. ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social)
 - [traceroot](https://github.com/traceroot-ai/traceroot): Agent observability platform that traces model and tool calls, flags failing production runs and verifies fixes with evals. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+- [ai-seo-llms-txt-geo-auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor): Open-source CLI, GitHub Action, and VS Code/Open VSX extension that audits developer docs and repositories for `/llms.txt` Soft-404s, `Accept: text/markdown` agent context bloat, JSON-LD `@graph`, and AI crawler `robots.txt` rules. ![GitHub Repo stars](https://img.shields.io/github/stars/xiaomo945/ai-seo-llms-txt-geo-auditor?style=social)
 
 ## Software Development
 
