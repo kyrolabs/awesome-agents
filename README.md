@@ -201,6 +201,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [OpenQodex](https://github.com/openqodex/openqodex): AI code review that checks a change before you push and reviews pull requests in your own CI, with a code graph of your repository. ![GitHub Repo stars](https://img.shields.io/github/stars/openqodex/openqodex?style=social)
 - [intentic](https://github.com/intentic/intentic): Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff. ![GitHub Repo stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 - [Hub](https://github.com/icons8/hub): Self-hosted hub that runs many AI coding agent sessions at once, hands out the work and brings you only the decisions in the browser or Telegram. ![GitHub Repo stars](https://img.shields.io/github/stars/icons8/hub?style=social)
+- [outprinted](https://github.com/outprinted/outprinted): Local parametric 3D CAD workbench and MCP server for coding agents with editable build123d Python, Netgen/NGSolve linear-elastic FEA, MuJoCo rigid-body physics trials, and bundled OrcaSlicer 2.4.2 slicing. ![GitHub Repo stars](https://img.shields.io/github/stars/outprinted/outprinted?style=social)
 
 ## Research
 
