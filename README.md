@@ -109,6 +109,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect): Records TypeScript agent runs locally, compares tool calls and checks for missing steps in CI. ![GitHub Repo stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
 - [AgentLeak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets. ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social)
 - [traceroot](https://github.com/traceroot-ai/traceroot): Agent observability platform that traces model and tool calls, flags failing production runs and verifies fixes with evals. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+- [LangWatch](https://github.com/langwatch/langwatch): Platform that traces, evaluates and tests AI agents, with simulated users for end-to-end runs. ![GitHub Repo stars](https://img.shields.io/github/stars/langwatch/langwatch?style=social)
 
 ## Software Development
 
