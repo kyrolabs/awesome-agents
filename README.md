@@ -201,6 +201,7 @@ Awesome Agents is a curated list of open-source tools and products to build AI a
 - [OpenQodex](https://github.com/openqodex/openqodex): AI code review that checks a change before you push and reviews pull requests in your own CI, with a code graph of your repository. ![GitHub Repo stars](https://img.shields.io/github/stars/openqodex/openqodex?style=social)
 - [intentic](https://github.com/intentic/intentic): Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff. ![GitHub Repo stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 - [Hub](https://github.com/icons8/hub): Self-hosted hub that runs many AI coding agent sessions at once, hands out the work and brings you only the decisions in the browser or Telegram. ![GitHub Repo stars](https://img.shields.io/github/stars/icons8/hub?style=social)
+- [xibe](https://github.com/xibe-ai/xibe): Terminal coding agent harness in a single small C++26 binary (MIT): sign in with the Claude, ChatGPT or Copilot plan you already pay for or bring any model including a local one, every shell command behind an OS-enforced sandbox with secrets masked, a local retrieval engine that picks the code that matters instead of pasting whole files, and ACP/MCP entry points for editors, scripts and CI. Formerly agentty. ![GitHub Repo stars](https://img.shields.io/github/stars/xibe-ai/xibe?style=social)
 
 ## Research
 
